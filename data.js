@@ -1,0 +1,824 @@
+export const SITE_DATA = {
+  email: "yaodong.shen@seu.edu.cn",
+  github: "https://github.com/yaodong-shen",
+
+  ui: {
+    en: {
+      nav: {
+        about: "About",
+        news: "News",
+        education: "Education",
+        experience: "Experience",
+        publications: "Publications",
+        oss: "Open Source",
+        honors: "Honors",
+      },
+      langSwitch: "中文",
+      hero: {
+        emailBtn: "Email",
+        location: "Nanjing · SEU PALM Lab",
+        bioHtml: `
+          <p>
+            Hi, I'm <strong>Yaodong Shen</strong> (you can also call me <strong>Buduoqiu</strong>).
+            I received my B.Eng. from <strong>Hohai University</strong> (Dayu Honors College), and I'm
+            now a second-year M.Eng. student at <strong>PALM Lab, Southeast University</strong>, while
+            interning with the <strong>Xiaohongshu OneModel</strong> team.
+            <button type="button" class="inline-lang-link" data-inline-lang>中文 ↗</button>
+          </p>
+          <p>
+            Earlier at SEU, I worked on partial-label and weakly supervised learning, resulting in a
+            <strong>NeurIPS 2026</strong> paper and an <strong>IEEE TPAMI</strong> submission. More
+            recently, my focus has shifted toward <strong>LLMs, Agents, and AI Infra</strong>—alongside
+            recommendation foundation models and generative recommendation at OneModel—with upcoming
+            work targeting <strong>ICML</strong> and core contributions to a <strong>CVPR</strong> submission.
+          </p>
+          <p>
+            Outside academics, I'm closely involved in entrepreneurship and open source: I formed a team
+            at Prof. Zexiang Li's <strong>XbotPark</strong> and secured RMB 500K in seed funding, and I
+            actively contribute to open-source communities across the <strong>Alibaba / ModelScope</strong>
+            and <strong>Ant Group</strong> ecosystems as well as <strong>vLLM</strong> and <strong>Dify</strong>.
+            Looking ahead, I hope to build an impactful open-source project of my own.
+          </p>
+        `,
+        contactNoteHtml: `Whether it's research collaboration, open-source work, or a casual chat, feel free to reach out anytime at <a href="mailto:yaodong.shen@seu.edu.cn" class="inline-mono-link">yaodong.shen@seu.edu.cn</a><button type="button" class="copy-inline-btn" data-copy-email-inline title="Copy email" aria-label="Copy email"></button>, or find me on <a href="https://github.com/yaodong-shen" target="_blank" rel="noopener noreferrer">GitHub</a> and <a href="https://openreview.net/forum?id=eAtYtntHfU" target="_blank" rel="noopener noreferrer">OpenReview</a>.`,
+        copy: "Copy",
+        copied: "Copied to clipboard",
+      },
+      sections: {
+        news: "News",
+        education: "Education",
+        experience: "Experience & Ventures",
+        publications: "Selected Publications",
+        oss: "Open-Source Contributions",
+        honors: "Selected Honors",
+      },
+      hints: {
+        clickCard: "Click any card for details",
+        close: "Close",
+      },
+      pub: {
+        actions: {
+          abs: "ABS",
+          bibtex: "BIBTEX",
+          pdf: "PDF",
+          openreview: "OPENREVIEW",
+          neurips: "NEURIPS",
+          code: "CODE",
+          copyBib: "Copy BibTeX",
+        },
+        drawerLabels: {
+          abs: "Abstract",
+          bibtex: "BibTeX Citation",
+        },
+        blindStrip: {
+          title: "1 Manuscript under Double-Blind Review",
+          venue: "CVPR 2027",
+          role: "Core Contributor",
+          note: "Title & authors withheld during blind review.",
+        },
+      },
+      oss: {
+        allLabel: "All",
+        mergedBadge: "Merged",
+        approvedBadge: "Approved",
+        openBadge: "Active",
+        moreProjects: (n, names) => `+ ${n} more (${names}) →`,
+        statsHtml: (merged, totalStars) =>
+          `<span><strong>${merged}</strong> Merged PRs</span><span>·</span><span><strong>${totalStars}</strong> Repo Stars</span>`,
+      },
+      honors: {
+        expand: (n) => `Show ${n} honors`,
+        collapse: "Hide",
+      },
+      footer: {
+        copy: "© 2026 Yaodong Shen",
+        updated: "Updated Dec 2026",
+      },
+      themeNames: {
+        system: "Theme: System",
+        light: "Theme: Light",
+        dark: "Theme: Dark",
+      },
+    },
+
+    "zh-CN": {
+      nav: {
+        about: "关于",
+        news: "动态",
+        education: "教育",
+        experience: "经历",
+        publications: "论文",
+        oss: "开源",
+        honors: "荣誉",
+      },
+      langSwitch: "EN",
+      hero: {
+        emailBtn: "邮箱",
+        location: "南京 · 东南大学 PALM Lab",
+        bioHtml: `
+          <p>
+            Hi，我是<strong>申耀东</strong>，也可以叫我<strong>不多秋</strong>。本科毕业于<strong>河海大学大禹学院</strong>，目前在<strong>东南大学 PALM Lab</strong> 读研二，同时在<strong>小红书 OneModel 团队</strong>实习。
+            <button type="button" class="inline-lang-link" data-inline-lang>EN ↗</button>
+          </p>
+          <p>
+            在东大前期主要做偏标记与弱监督学习，目前有一篇 <strong>NeurIPS 2026</strong> 录用和一篇 <strong>IEEE TPAMI</strong> 在投；后面研究重心逐步转向 <strong>LLM、Agent 与 AI Infra</strong>（在小红书 OneModel 也主要参与推荐基础模型与生成式推荐），目前有工作计划投稿 <strong>ICML</strong>，也作为核心成员参与了一篇 <strong>CVPR</strong> 投稿。
+          </p>
+          <p>
+            学业之外，我一直很关注创业和开源：在李泽湘教授的 <strong>XbotPark</strong> 组建团队拿到了首轮 50 万元投资；平时也持续给<strong>阿里系（魔搭 / AgentScope）、蚂蚁系（TorchTurbo / VSAG）以及 vLLM、Dify</strong> 等开源社区贡献代码，也期待未来能做出一个真正属于自己的、有影响力的开源项目。
+          </p>
+        `,
+        contactNoteHtml: `无论科研合作、开源共建还是技术交流咨询，都欢迎随时联系我：<a href="mailto:yaodong.shen@seu.edu.cn" class="inline-mono-link">yaodong.shen@seu.edu.cn</a><button type="button" class="copy-inline-btn" data-copy-email-inline title="复制邮箱" aria-label="复制邮箱"></button>，也可以在 <a href="https://github.com/yaodong-shen" target="_blank" rel="noopener noreferrer">GitHub</a> 或 <a href="https://openreview.net/forum?id=eAtYtntHfU" target="_blank" rel="noopener noreferrer">OpenReview</a> 找到我。`,
+        copy: "复制",
+        copied: "已复制到剪贴板",
+      },
+      sections: {
+        news: "近期动态",
+        education: "教育经历",
+        experience: "科研、实习与创业",
+        publications: "代表性论文",
+        oss: "开源贡献",
+        honors: "荣誉与奖项",
+      },
+      hints: {
+        clickCard: "点击卡片查看详情",
+        close: "收起",
+      },
+      pub: {
+        actions: {
+          abs: "摘要",
+          bibtex: "引用",
+          pdf: "PDF",
+          openreview: "OPENREVIEW",
+          neurips: "NEURIPS",
+          code: "代码",
+          copyBib: "复制 BibTeX",
+        },
+        drawerLabels: {
+          abs: "论文摘要",
+          bibtex: "BibTeX 引用",
+        },
+        blindStrip: {
+          title: "另有 1 篇论文在审",
+          venue: "CVPR 2027（审稿中）",
+          role: "核心成员",
+          note: "双盲评审阶段，暂隐去标题与作者顺序。",
+        },
+      },
+      oss: {
+        allLabel: "全部生态",
+        mergedBadge: "已合并",
+        approvedBadge: "已 Approve",
+        openBadge: "进行中",
+        moreProjects: (n, names) => `还有 ${n} 项（${names}）→`,
+        statsHtml: (merged, totalStars) =>
+          `<span><strong>${merged}</strong> 个已合并 PR</span><span>·</span><span><strong>${totalStars}</strong> 累计项目 Stars</span>`,
+      },
+      honors: {
+        expand: (n) => `展开 ${n} 项荣誉`,
+        collapse: "收起",
+      },
+      footer: {
+        copy: "© 2026 申耀东 · Yaodong Shen",
+        updated: "更新于 2026 年 12 月",
+      },
+      themeNames: {
+        system: "主题：跟随系统",
+        light: "主题：浅色",
+        dark: "主题：深色",
+      },
+    },
+  },
+
+  news: [
+    {
+      date: "2026.09",
+      kind: "paper",
+      tag: { en: "Paper", "zh-CN": "论文" },
+      text: {
+        en: '<span class="news-lead">Paper Accepted!</span> Our paper <strong>AdapMatch</strong> (student first author) was accepted to <strong>NeurIPS 2026</strong> — huge thanks to all co-authors! <a href="https://openreview.net/forum?id=eAtYtntHfU" target="_blank" rel="noopener noreferrer">[OpenReview]</a> <a href="https://github.com/yaodong-shen/AdapMatch" target="_blank" rel="noopener noreferrer">[Code]</a>',
+        "zh-CN": '<span class="news-lead">论文接收！</span>学生一作论文 <strong>AdapMatch</strong> 被 <strong>NeurIPS 2026</strong> 正式录用，非常感谢各位合作者！<a href="https://openreview.net/forum?id=eAtYtntHfU" target="_blank" rel="noopener noreferrer">[OpenReview]</a> <a href="https://github.com/yaodong-shen/AdapMatch" target="_blank" rel="noopener noreferrer">[代码]</a>',
+      },
+    },
+    {
+      date: "2026.09",
+      kind: "internship",
+      tag: { en: "Intern", "zh-CN": "实习" },
+      text: {
+        en: '<span class="news-lead">New Internship!</span> Joined the <strong>Xiaohongshu OneModel</strong> team to explore recommendation foundation models and generative recommendation.',
+        "zh-CN": '<span class="news-lead">开启实习！</span>正式加入<strong>小红书 OneModel 团队</strong>，和大家一起探索推荐基础模型与大语言生成式推荐。',
+      },
+    },
+    {
+      date: "2026.08",
+      kind: "venture",
+      tag: { en: "Funding", "zh-CN": "融资" },
+      text: {
+        en: '<span class="news-lead">Seed Funded!</span> Formed our AI × Hardware sleep team at <strong>XbotPark</strong> and passed pitch review for <strong>RMB 500K</strong> in initial funding!',
+        "zh-CN": '<span class="news-lead">拿到融资！</span>在 <strong>XbotPark</strong> 组建的 AI 睡眠硬件团队顺利通过立项答辩，拿到<strong>首轮 50 万元</strong>启动资金！',
+      },
+    },
+    {
+      date: "2026.05",
+      kind: "venture",
+      tag: { en: "Selected", "zh-CN": "入选" },
+      text: {
+        en: '<span class="news-lead">Selected!</span> Admitted to Prof. Zexiang Li\'s <strong>XbotPark</strong> incubation camp (20+ / 1,000+ applicants, ~2%), kicking off our AI × Hardware venture!',
+        "zh-CN": '<span class="news-lead">成功入围！</span>从千余名申请者中入选李泽湘教授 <strong>XbotPark</strong> 孵化营（20+ / 1,000+，约 2%），正式踏上 AI 硬件创业探索之旅。',
+      },
+    },
+    {
+      date: "2026.03",
+      kind: "paper",
+      tag: { en: "Preprint", "zh-CN": "投稿" },
+      text: {
+        en: '<span class="news-lead">New Submission!</span> Submitted <strong>Three Stones, One Bird</strong> (noisy partial-label learning) to <strong>IEEE TPAMI</strong> — fingers crossed!',
+        "zh-CN": '<span class="news-lead">新稿投出！</span>噪声偏标记学习工作 <strong>Three Stones, One Bird</strong> 已投稿 <strong>IEEE TPAMI</strong>，期待好消息！',
+      },
+    },
+    {
+      date: "2025.09",
+      kind: "edu",
+      tag: { en: "SEU", "zh-CN": "入学" },
+      text: {
+        en: '<span class="news-lead">New Chapter!</span> Joined <strong>PALM Lab at Southeast University</strong> — looking forward to the research journey ahead!',
+        "zh-CN": '<span class="news-lead">新旅程开启！</span>正式加入<strong>东南大学 PALM Lab</strong>，期待这段科研之旅！',
+      },
+    },
+  ],
+
+  education: [
+    {
+      id: "seu",
+      logo: "./assets/logos/seu.png",
+      logoAlt: "Southeast University emblem",
+      period: "2025.09 – 2028.06",
+      org: { en: "Southeast University", "zh-CN": "东南大学（985）" },
+      role: {
+        en: "M.Eng. in Software Engineering · PALM Lab",
+        "zh-CN": "软件工程硕士 · PALM Lab",
+      },
+      location: { en: "Nanjing", "zh-CN": "南京" },
+      sub: {
+        en: "School of Computer Science & Engineering · PALM Lab",
+        "zh-CN": "计算机科学与工程学院 · 模式学习与挖掘实验室（PALM）",
+      },
+      bullets: {
+        en: [
+          "Working on reliable machine learning under imperfect supervision (partial-label, long-tail, noisy labels) and LLM agent memory.",
+          "Student first-author paper AdapMatch accepted at NeurIPS 2026; follow-up works under review at IEEE TPAMI and CVPR 2027.",
+        ],
+        "zh-CN": [
+          "研究方向为不完备监督下的可靠机器学习（偏标记、长尾、噪声标签）与大模型 Agent Memory。",
+          "学生一作论文 AdapMatch 录用于 NeurIPS 2026，另有两篇工作分别在投 IEEE TPAMI 与 CVPR 2027。",
+        ],
+      },
+      tags: {
+        en: ["PALM Lab", "Reliable ML", "Agent Memory", "NeurIPS 2026"],
+        "zh-CN": ["PALM 实验室", "可靠机器学习", "Agent Memory", "NeurIPS 2026"],
+      },
+    },
+    {
+      id: "hhu",
+      logo: "./assets/logos/hhu-emblem.png",
+      logoAlt: "Hohai University emblem",
+      period: "2021.09 – 2025.06",
+      org: { en: "Hohai University", "zh-CN": "河海大学（211）" },
+      role: {
+        en: "B.Eng. in Computer Science · Dayu Honors College",
+        "zh-CN": "计算机科学与技术本科 · 大禹学院",
+      },
+      location: { en: "Nanjing", "zh-CN": "南京" },
+      sub: {
+        en: "Dayu Honors College (Honors Talent Program)",
+        "zh-CN": "大禹学院（拔尖人才培养学院）",
+      },
+      bullets: {
+        en: [
+          "GPA 4.65 / 5.00, ranked 3rd in major.",
+          "Received the National Scholarship (Top 2 in School) and National Second Prize at the China Software Cup.",
+        ],
+        "zh-CN": [
+          "本科 GPA 4.65 / 5.00，专业第三。",
+          "获国家奖学金（全院前二）、中国软件杯全国二等奖。",
+        ],
+      },
+      tags: {
+        en: ["GPA 4.65/5.00", "Rank 3", "National Scholarship"],
+        "zh-CN": ["GPA 4.65/5.00", "专业第三", "国家奖学金"],
+      },
+    },
+  ],
+
+  experience: [
+    {
+      id: "xhs-onemodel",
+      logo: "./assets/logos/xhs.svg",
+      logoAlt: "Xiaohongshu logo",
+      logoPad: true,
+      period: "2026.09 – Present",
+      org: { en: "Xiaohongshu · OneModel", "zh-CN": "小红书 · OneModel" },
+      role: {
+        en: "Research Intern · Foundation RecSys",
+        "zh-CN": "算法实习生 · 推荐基础模型",
+      },
+      location: { en: "Intern", "zh-CN": "实习" },
+      sub: {
+        en: "Xiaohongshu OneModel Team · Recommendation Foundation Models & Generative Rec",
+        "zh-CN": "小红书 OneModel 团队 · 推荐基础模型与大语言生成式推荐",
+      },
+      bullets: {
+        en: [
+          "Working on unified recommendation foundation models and model architecture iterations within the OneModel team.",
+          "Exploring LLM-based generative recommendation approaches at industrial scale.",
+        ],
+        "zh-CN": [
+          "在小红书 OneModel 团队参与统一推荐基础模型与核心模型架构演进。",
+          "探索大语言生成式推荐（Generative Recommendation）在大规模工业场景下的落地方式。",
+        ],
+      },
+      tags: {
+        en: ["OneModel", "Foundation Model", "Model Architecture", "Generative Rec"],
+        "zh-CN": ["OneModel", "推荐基础模型", "模型架构", "生成式推荐"],
+      },
+    },
+    {
+      id: "palm",
+      logo: "./assets/logos/palm.png",
+      logoAlt: "PALM Lab emblem",
+      period: "2025 – Present",
+      org: { en: "PALM Lab · SEU", "zh-CN": "东南大学 PALM Lab" },
+      role: { en: "Graduate Researcher", "zh-CN": "研究生科研" },
+      location: { en: "Nanjing", "zh-CN": "南京" },
+      sub: {
+        en: "Pattern Learning and Mining Lab · Reliable ML & Agent Memory",
+        "zh-CN": "模式学习与挖掘实验室 · 可靠机器学习与智能体记忆",
+      },
+      bullets: {
+        en: [
+          "Conducted theoretical and empirical work on bias decoupling under unknown distributions (NeurIPS 2026) and bound-guided noisy PLL (IEEE TPAMI under review).",
+          "Core contributor on a manuscript under review at CVPR 2027, alongside ongoing work on LLM agent memory.",
+        ],
+        "zh-CN": [
+          "完成未知类别分布偏差解耦（NeurIPS 2026）与泛化误差界引导的噪声偏标记学习（IEEE TPAMI 审稿中）。",
+          "作为核心成员参与 CVPR 2027 在投工作，同时跟进 LLM Agent Memory 方向。",
+        ],
+      },
+      tags: {
+        en: ["Weak Supervision", "Long-Tail", "Generalization Bounds", "Agent Memory"],
+        "zh-CN": ["弱监督学习", "长尾分布", "泛化误差界", "Agent Memory"],
+      },
+    },
+    {
+      id: "xbotpark",
+      logo: "./assets/logos/xbotpark-icon.png",
+      logoAlt: "XbotPark logo",
+      logoPad: true,
+      period: "2026.05 – Present",
+      org: { en: "XbotPark · AI × Hardware", "zh-CN": "XbotPark · AI × 硬件" },
+      role: { en: "Co-founder · Product & Tech", "zh-CN": "联合创始人 · 产品与技术" },
+      location: { en: "Songshan Lake", "zh-CN": "松山湖" },
+      sub: {
+        en: "Prof. Zexiang Li's XbotPark · Top ~2% Selected · RMB 500K Seed Funding",
+        "zh-CN": "李泽湘教授 XbotPark 孵化营（20+ / 1,000+）· 首轮 50 万元",
+      },
+      bullets: {
+        en: [
+          "Selected into XbotPark in May 2026 (~2% acceptance); formed our founding team and secured RMB 500K in initial seed funding in August 2026 for an AI sleep-intervention hardware product.",
+          "Also built Fingertip Spark (Anhui Top 10 Digital Culture Innovation Case) and AI personalized growth reports used across 3 kindergartens in Nanjing (500+ families).",
+        ],
+        "zh-CN": [
+          "2026 年 5 月入选 XbotPark 孵化营（1,000+ 进 20+），8 月组建 AI 睡眠硬件团队并通过答辩拿到首轮 50 万元启动资金。",
+          "另做过「指尖星火」青年科创（安徽数字文旅十佳案例）以及落地南京 3 所幼儿园的 AI 成长报告服务（500+ 家庭）。",
+        ],
+      },
+      tags: {
+        en: ["AI × Hardware", "RMB 500K Seed", "Product Practice"],
+        "zh-CN": ["AI × 硬件", "首轮 50 万", "产品实践"],
+      },
+    },
+  ],
+
+  publications: [
+    {
+      id: "adapmatch",
+      title: "AdapMatch: Adaptive Bias Decoupling for Semi-Supervised Partial Label Learning under Unknown Class Distributions",
+      titleZh: "未知类别分布下半监督偏标记学习的自适应偏差解耦",
+      authors: [
+        { name: "Yuheng Jia*" },
+        { name: "Yaodong Shen*", self: true },
+        { name: "Jiahao Jiang" },
+        { name: "Hui Liu" },
+        { name: "Junhui Hou†" },
+      ],
+      venueDetail: {
+        en: "NeurIPS 2026 (Main Track, Poster)",
+        "zh-CN": "NeurIPS 2026（Main Track, Poster）",
+      },
+      badges: [
+        { text: "CCF-A", cls: "badge-ccfa" },
+        { text: { en: "Student 1st Author", "zh-CN": "学生一作" }, cls: "badge-primary" },
+      ],
+      thumb: "./assets/adapmatch-framework.webp",
+      thumbCaption: {
+        en: "AdapMatch dual-branch framework: Distribution-Aware Selector (DAS) and Calibration-Aware Disambiguator (CAD) connected by a self-correcting class prior.",
+        "zh-CN": "AdapMatch 双分支框架：分布感知准入（DAS）与先验校准消歧（CAD）通过自校正类别先验形成闭环。",
+      },
+      abstract: {
+        en: "In semi-supervised partial label learning (SSPLL) under unknown long-tailed class distributions, high-confidence pseudo-label selection and candidate-label disambiguation reinforce each other's bias—oversampling head classes while gradually dropping tail classes. AdapMatch decouples both biases via a Distribution-Aware Selector (DAS) and Calibration-Aware Disambiguator (CAD) linked by an EMA-updated class prior. Across five visual benchmarks (CIFAR-10/100/100H, STL-10, ImageNet-127), it reaches 82.46% on CIFAR-10 (γ=10, q=0.7) and improves over prior SSPLL/LTSSL methods by up to 41.31 percentage points.",
+        "zh-CN": "在未知长尾类别分布的半监督偏标记学习（SSPLL）中，高置信伪标签筛选与候选标签消歧会相互放大偏差，导致头部类过采样、尾部类样本逐渐流失。AdapMatch 通过分布感知准入（DAS）与先验校准消歧（CAD）解耦两类偏差，并借助 EMA 类别先验估计构成自校正闭环。在 CIFAR-10/100/100H、STL-10 和 ImageNet-127 五个基准上，较代表性方法最高提升 41.31 个百分点（CIFAR-10 γ=10, q=0.7 达 82.46%）。",
+      },
+      bibtex: `@inproceedings{jia2026adapmatch,
+  title     = {AdapMatch: Adaptive Bias Decoupling for Semi-Supervised Partial Label Learning under Unknown Class Distributions},
+  author    = {Jia, Yuheng and Shen, Yaodong and Jiang, Jiahao and Liu, Hui and Hou, Junhui},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=eAtYtntHfU}
+}`,
+      links: {
+        pdf: "./assets/adapmatch-paper.pdf",
+        openreview: "https://openreview.net/forum?id=eAtYtntHfU",
+        neurips: "https://neurips.cc/virtual/2026/loc/sydney/poster/150939",
+        code: "https://github.com/yaodong-shen/AdapMatch",
+      },
+    },
+    {
+      id: "plrc",
+      title: "Three Stones, One Bird: Generalization Error Bound Guided Noisy Partial Label Learning",
+      titleZh: "泛化误差界指导的噪声偏标记学习",
+      authors: [
+        { name: "Yuheng Jia" },
+        { name: "Yaodong Shen", self: true },
+        { name: "Xiaorui Peng" },
+        { name: "Ran Wang" },
+        { name: "Min-Ling Zhang" },
+      ],
+      venueDetail: {
+        en: "IEEE TPAMI (Under Review)",
+        "zh-CN": "IEEE TPAMI（审稿中）",
+      },
+      badges: [
+        { text: "CCF-A", cls: "badge-ccfa" },
+        { text: "SCI-Q1", cls: "badge-q1" },
+        { text: { en: "Under Review", "zh-CN": "审稿中" }, cls: "badge-amber" },
+      ],
+      thumb: "./assets/prism-framework.webp",
+      thumbCaption: {
+        en: "Generalization-bound-guided noisy partial label learning: early-confidence optimal transport alignment, progressive ECK separation, and adaptive candidate-set reconstruction.",
+        "zh-CN": "泛化误差界指导的噪声偏标记学习：早期置信度最优传输对齐、渐进式样本分离与自适应候选集重构。",
+      },
+      abstract: {
+        en: "When annotation noise excludes the ground-truth label from a candidate set, standard partial-label disambiguation breaks down. We derive a generalization error bound for noisy partial label learning linking excess risk to label noise rate (ε), candidate-set ambiguity (α), and class-prior mismatch (ΔTV), leading to a unified plug-in framework combining optimal-transport distribution alignment, progressive sample separation, and instance-adaptive candidate reconstruction. Across seven synthetic, fine-grained, and real crowdsourced benchmarks, it reaches 93.96% on CIFAR-10 (η=0.5, γ=0.4), outperforming PiCO+ by up to 18.37 percentage points.",
+        "zh-CN": "当标注噪声导致真实标签不在候选集中时，常规偏标记消歧会直接失效。本文推导了面向噪声偏标记学习（NPLL）的泛化误差界，将超额风险刻画为噪声率（ε）、候选集冗余度（α）与类别先验偏移（ΔTV），据此给出早期置信度最优传输对齐、渐进式噪声分离与实例自适应候选集重构的统一框架。在 7 个合成、细粒度及真实众包数据集上较主流方法最高提升 18.37 个百分点（CIFAR-10 达 93.96%）。",
+      },
+      bibtex: `@article{jia2026threestones,
+  title   = {Three Stones, One Bird: Generalization Error Bound Guided Noisy Partial Label Learning},
+  author  = {Jia, Yuheng and Shen, Yaodong and Peng, Xiaorui and Wang, Ran and Zhang, Min-Ling},
+  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence (Under Review)},
+  year    = {2026}
+}`,
+      links: {},
+    },
+  ],
+
+  ossEcosystems: [
+    {
+      id: "alibaba",
+      logo: "./assets/logos/alibaba.png",
+      title: { en: "Alibaba & ModelScope", "zh-CN": "阿里系 · 魔搭与通义生态" },
+      shortTab: { en: "Alibaba", "zh-CN": "阿里系" },
+      summary: {
+        en: "LLM fine-tuning, multi-agent orchestration, and developer tooling.",
+        "zh-CN": "大模型微调、多智能体编排与研发提效工具链。",
+      },
+      previewLimit: 4,
+      items: [
+        {
+          name: "alibaba/open-code-review",
+          shortName: "open-code-review",
+          logo: "./assets/logos/alibaba.png",
+          stars: 59507,
+          pr: "#1448",
+          status: "merged",
+          prUrl: "https://github.com/alibaba/open-code-review/pull/1448",
+          repoUrl: "https://github.com/alibaba/open-code-review",
+          desc: {
+            en: "Added F# language review rules and parser integration.",
+            "zh-CN": "新增 F# 语言审查规则与解析支持。",
+          },
+        },
+        {
+          name: "agentscope-ai/QwenPaw",
+          shortName: "QwenPaw",
+          logo: "./assets/logos/agentscope-ai.png",
+          stars: 38419,
+          pr: "#6502",
+          status: "merged",
+          prUrl: "https://github.com/agentscope-ai/QwenPaw/pull/6502",
+          repoUrl: "https://github.com/agentscope-ai/QwenPaw",
+          desc: {
+            en: "Fixed developer setup instructions to include test extra dependencies.",
+            "zh-CN": "补齐开发环境测试依赖配置指引。",
+          },
+        },
+        {
+          name: "agentscope-ai/agentscope",
+          shortName: "AgentScope",
+          logo: "./assets/logos/agentscope-ai.png",
+          stars: 37621,
+          pr: "#2544",
+          status: "merged",
+          prUrl: "https://github.com/agentscope-ai/agentscope/pull/2544",
+          repoUrl: "https://github.com/agentscope-ai/agentscope",
+          desc: {
+            en: "Fixed multi-agent pipeline to honor verifier context reset across turns.",
+            "zh-CN": "修复多智能体流水线验证器上下文重置不生效的问题。",
+          },
+        },
+        {
+          name: "modelscope/ms-swift",
+          shortName: "ms-swift",
+          logo: "./assets/logos/modelscope.png",
+          stars: 16327,
+          pr: "#9832",
+          status: "merged",
+          prUrl: "https://github.com/modelscope/ms-swift/pull/9832",
+          repoUrl: "https://github.com/modelscope/ms-swift",
+          desc: {
+            en: "Preserved explicit PEFT LoRA dtype during model initialization.",
+            "zh-CN": "修复微调初始化时显式 PEFT LoRA dtype 被覆盖的问题。",
+          },
+        },
+      ],
+    },
+    {
+      id: "ant",
+      logo: "./assets/logos/antgroup.png",
+      title: { en: "Ant Group & inclusionAI", "zh-CN": "蚂蚁系 · inclusionAI / AntV" },
+      shortTab: { en: "Ant Group", "zh-CN": "蚂蚁系" },
+      summary: {
+        en: "Distributed LLM training infra, C++/CUDA vector search kernels, and data visualization.",
+        "zh-CN": "大模型分布式训练基建、C++/CUDA 向量检索内核与数据可视化。",
+      },
+      previewLimit: 4,
+      items: [
+        {
+          name: "inclusionAI/TorchTurbo",
+          shortName: "TorchTurbo",
+          logo: "./assets/logos/inclusionAI.png",
+          stars: 51,
+          pr: "#113",
+          status: "approved",
+          prUrl: "https://github.com/inclusionAI/TorchTurbo/pull/113",
+          repoUrl: "https://github.com/inclusionAI/TorchTurbo",
+          desc: {
+            en: "Ling-3.0-tiny CUDA BF16 SFT support, Dockerfile & FSDP2 EP DCP resume fix (Dual LGTM).",
+            "zh-CN": "Ling-3.0-tiny CUDA 全流程 SFT 与 FSDP2 EP DCP 断点续训修复（双维护者 LGTM）。",
+          },
+        },
+        {
+          name: "antgroup/vsag",
+          shortName: "VSAG",
+          logo: "./assets/logos/antgroup.png",
+          stars: 523,
+          pr: "#3718–#3722",
+          status: "approved",
+          prUrl: "https://github.com/antgroup/vsag/pulls/yaodong-shen",
+          repoUrl: "https://github.com/antgroup/vsag",
+          desc: {
+            en: "4 C++/CUDA PRs: FP16 bounded-memory E-Means, CUDA backend, SIMQ C API, parallel HGraph GetStats.",
+            "zh-CN": "4 项 C++/CUDA 底层 PR：E-Means FP16/CUDA 后端、SIMQ 多向量 C API、HGraph 并行加速。",
+          },
+        },
+        {
+          name: "antvis/GPT-Vis",
+          shortName: "AntV GPT-Vis",
+          logo: "./assets/logos/antvis.png",
+          stars: 818,
+          pr: "#499",
+          status: "merged",
+          prUrl: "https://github.com/antvis/GPT-Vis/pull/499",
+          repoUrl: "https://github.com/antvis/GPT-Vis",
+          desc: {
+            en: "Contributed the LLM Serving Engines Pulse gallery visualization.",
+            "zh-CN": "贡献《LLM 推理引擎版本演进脉搏》交互式数据可视化作品。",
+          },
+        },
+        {
+          name: "agentuniverse-ai/agentUniverse",
+          shortName: "agentUniverse",
+          logo: "./assets/logos/agentuniverse-ai.png",
+          stars: 2443,
+          pr: "#832",
+          status: "merged",
+          prUrl: "https://github.com/agentuniverse-ai/agentUniverse/pull/832",
+          repoUrl: "https://github.com/agentuniverse-ai/agentUniverse",
+          desc: {
+            en: "Preserved archive member lookup names in tool utilities.",
+            "zh-CN": "修复工具模块归档成员查找异常。",
+          },
+        },
+      ],
+    },
+    {
+      id: "infra",
+      logo: "./assets/logos/vllm-project.png",
+      title: { en: "LLM Inference & ML Infra", "zh-CN": "大模型推理与评测基建" },
+      shortTab: { en: "Inference & Infra", "zh-CN": "推理与基建" },
+      summary: {
+        en: "Multimodal serving acceleration, reasoning-model evaluation, and ML feature infra.",
+        "zh-CN": "多模态推理加速、推理模型评测基准与特征工程基建。",
+      },
+      previewLimit: 4,
+      items: [
+        {
+          name: "vllm-project/vllm",
+          shortName: "vLLM",
+          logo: "./assets/logos/vllm-project.png",
+          stars: 99064,
+          pr: "#74543",
+          status: "open",
+          prUrl: "https://github.com/vllm-project/vllm/pull/74543",
+          repoUrl: "https://github.com/vllm-project/vllm",
+          desc: {
+            en: "ViT encoder CUDA Graph capture/replay support for LLaVA-NeXT multimodal inference.",
+            "zh-CN": "为 LLaVA-NeXT 多模态推理实现 ViT 编码器 CUDA Graph 捕获与重放。",
+          },
+        },
+        {
+          name: "EleutherAI/lm-evaluation-harness",
+          shortName: "LM Eval Harness",
+          logo: "./assets/logos/EleutherAI.png",
+          stars: 14684,
+          pr: "#3959",
+          status: "merged",
+          prUrl: "https://github.com/EleutherAI/lm-evaluation-harness/pull/3959",
+          repoUrl: "https://github.com/EleutherAI/lm-evaluation-harness",
+          desc: {
+            en: "Added think_end_token support for reasoning-model chat completions evaluation.",
+            "zh-CN": "为推理模型评测补齐 chat completions 的 think_end_token 支持。",
+          },
+        },
+        {
+          name: "feast-dev/feast",
+          shortName: "Feast",
+          logo: "./assets/logos/feast-dev.png",
+          stars: 7399,
+          pr: "#6697",
+          status: "merged",
+          prUrl: "https://github.com/feast-dev/feast/pull/6697",
+          repoUrl: "https://github.com/feast-dev/feast",
+          desc: {
+            en: "Added remote registry client packaging extra for lightweight deployments.",
+            "zh-CN": "补齐轻量级远程 registry 客户端可选依赖项。",
+          },
+        },
+      ],
+    },
+    {
+      id: "agent-rag",
+      logo: "./assets/logos/langgenius.png",
+      title: { en: "Global Agent, Memory & RAG", "zh-CN": "全球 Agent / RAG / 记忆生态" },
+      shortTab: { en: "Agent & RAG", "zh-CN": "Agent 与 RAG" },
+      summary: {
+        en: "Production agent orchestration, document parsing pipelines, and RAG memory systems.",
+        "zh-CN": "生产级 Agent 编排、文档解析流水线与检索记忆系统。",
+      },
+      previewLimit: 4,
+      items: [
+        {
+          name: "langgenius/dify",
+          shortName: "Dify",
+          logo: "./assets/logos/langgenius.png",
+          stars: 163262,
+          pr: "#48530",
+          status: "merged",
+          prUrl: "https://github.com/langgenius/dify/pull/48530",
+          repoUrl: "https://github.com/langgenius/dify",
+          desc: {
+            en: "Refactored TiDBVector test construction through its real initializer.",
+            "zh-CN": "重构 TiDBVector 单元测试构造路径。",
+          },
+        },
+        {
+          name: "docling-project/docling",
+          shortName: "Docling",
+          logo: "./assets/logos/docling-project.png",
+          stars: 72045,
+          pr: "#3954",
+          status: "merged",
+          prUrl: "https://github.com/docling-project/docling/pull/3954",
+          repoUrl: "https://github.com/docling-project/docling",
+          desc: {
+            en: "Recorded MLX generated token counts accurately in the VLM pipeline.",
+            "zh-CN": "修复文档解析 VLM 流水线中 MLX 生成 token 计数缺失问题。",
+          },
+        },
+        {
+          name: "deepset-ai/haystack",
+          shortName: "Haystack",
+          logo: "./assets/logos/deepset-ai.png",
+          stars: 27250,
+          pr: "#12218",
+          status: "merged",
+          prUrl: "https://github.com/deepset-ai/haystack/pull/12218",
+          repoUrl: "https://github.com/deepset-ai/haystack",
+          desc: {
+            en: "Enabled strict static type checking for CacheChecker unit tests.",
+            "zh-CN": "为 CacheChecker 单元测试补齐静态类型检查。",
+          },
+        },
+        {
+          name: "livekit/agents",
+          shortName: "LiveKit Agents",
+          logo: "./assets/logos/livekit.png",
+          stars: 15606,
+          pr: "#6501",
+          status: "merged",
+          prUrl: "https://github.com/livekit/agents/pull/6501",
+          repoUrl: "https://github.com/livekit/agents",
+          desc: {
+            en: "Exposed realtime voice provider request IDs for observability.",
+            "zh-CN": "在实时语音 Agent 框架中暴露上游请求 ID。",
+          },
+        },
+        {
+          name: "lancedb/lancedb",
+          shortName: "LanceDB",
+          logo: "./assets/logos/lancedb.png",
+          stars: 12090,
+          pr: "#3699",
+          status: "merged",
+          prUrl: "https://github.com/lancedb/lancedb/pull/3699",
+          repoUrl: "https://github.com/lancedb/lancedb",
+          desc: {
+            en: "Exposed configurable streaming transform parallelism in Python SDK.",
+            "zh-CN": "为嵌入式多模态向量库 Python SDK 新增流式变换并行度配置。",
+          },
+        },
+        {
+          name: "Marker-Inc-Korea/AutoRAG",
+          shortName: "AutoRAG",
+          logo: "./assets/logos/Marker-Inc-Korea.png",
+          stars: 7024,
+          pr: "#1410",
+          status: "merged",
+          prUrl: "https://github.com/Marker-Inc-Korea/AutoRAG/pull/1410",
+          repoUrl: "https://github.com/Marker-Inc-Korea/AutoRAG",
+          desc: {
+            en: "Preserved chat prompt roles in legacy RAG prompt templates.",
+            "zh-CN": "修复历史模板路径中对话角色丢失的问题。",
+          },
+        },
+        {
+          name: "basicmachines-co/basic-memory",
+          shortName: "Basic Memory",
+          logo: "./assets/logos/basicmachines-co.png",
+          stars: 4970,
+          pr: "#1348",
+          status: "merged",
+          prUrl: "https://github.com/basicmachines-co/basic-memory/pull/1348",
+          repoUrl: "https://github.com/basicmachines-co/basic-memory",
+          desc: {
+            en: "Stability fixes for local-first Markdown knowledge-graph memory.",
+            "zh-CN": "为本地优先 Markdown 知识图谱记忆系统贡献稳定性修复。",
+          },
+        },
+      ],
+    },
+  ],
+
+  honors: [
+    {
+      title: { en: "National Scholarship", "zh-CN": "国家奖学金" },
+      sub: { en: "Top 2 in School · Ministry of Education", "zh-CN": "全院前二 · 教育部" },
+      detail: {
+        en: "Awarded for undergraduate academic excellence (GPA 4.65/5.00, Rank 3 at Dayu Honors College, Hohai University).",
+        "zh-CN": "本科期间以 GPA 4.65/5.00、大禹学院专业第三及科研竞赛成绩获评国家奖学金（全院前二）。",
+      },
+    },
+    {
+      title: { en: "China Software Cup — National 2nd Prize", "zh-CN": "中国软件杯全国二等奖" },
+      sub: { en: "National Collegiate Software Design Competition", "zh-CN": "全国大学生软件设计大赛" },
+      detail: {
+        en: "Won National Second Prize in the China Software Cup for end-to-end software design and algorithmic implementation.",
+        "zh-CN": "获中国软件杯大学生软件设计大赛全国二等奖。",
+      },
+    },
+    {
+      title: { en: "XbotPark Seed Funding (RMB 500K)", "zh-CN": "XbotPark 首轮立项（50 万元）" },
+      sub: { en: "Top ~2% (20+ / 1,000+) · 2026.08", "zh-CN": "20+ / 1,000+（~2%）· 2026.08" },
+      detail: {
+        en: "Selected into Prof. Zexiang Li's XbotPark incubation camp in May 2026 (~2%), formed the founding team, and passed pitch review for RMB 500K initial funding in August 2026.",
+        "zh-CN": "2026 年 5 月入选 XbotPark 孵化营，8 月组建 AI 睡眠硬件团队并通过答辩拿到首轮 50 万元启动资金。",
+      },
+    },
+    {
+      title: { en: "Top 10 Digital Culture Innovation Case", "zh-CN": "安徽数字文旅技术创新十佳案例" },
+      sub: { en: "Fingertip Spark · 2026", "zh-CN": "「指尖星火」青年科创 · 2026" },
+      detail: {
+        en: "Provincial recognition for combining an online knowledge platform with offline interactive youth science experiences.",
+        "zh-CN": "参与产品规划与体验设计，打造线上线下融合的青年科创项目并获省级十佳创新案例。",
+      },
+    },
+  ],
+};

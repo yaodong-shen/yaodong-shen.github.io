@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme-setting="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yaodong Shen · 申耀东</title>
+  <meta name="description" content="Yaodong Shen (申耀东) — M.Eng. student at PALM Lab, Southeast University; Research Intern at Xiaohongshu OneModel." />
+  <link rel="canonical" href="https://yaodong-shen.github.io/" />
+  <meta property="og:title" content="Yaodong Shen · 申耀东" />
+  <meta property="og:description" content="M.Eng. student at PALM Lab, Southeast University · Research Intern at Xiaohongshu OneModel · Reliable ML, LLM Agents & Infra." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yaodong-shen.github.io/" />
+  <meta property="og:image" content="https://yaodong-shen.github.io/assets/avatar.webp" />
+  <link rel="icon" type="image/webp" href="./assets/avatar.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("ys-theme") || "system";
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const effective = savedTheme === "system" ? (prefersDark ? "dark" : "light") : savedTheme;
+      document.documentElement.setAttribute("data-theme-setting", savedTheme);
+      document.documentElement.setAttribute("data-theme", effective);
+      const savedLang = localStorage.getItem("ys-lang");
+      if (savedLang === "zh-CN" || savedLang === "en") {
+        document.documentElement.setAttribute("lang", savedLang);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Fixed Frosted Top Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#sec-about" class="nav-brand" id="nav-brand" aria-label="Back to top">
+        <span>Yaodong Shen</span>
+        <span class="nav-brand-zh">申耀东</span>
+      </a>
+
+      <div class="nav-right">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#sec-about" data-nav="sec-about" data-i18n="nav.about">About</a></li>
+          <li><a href="#sec-news" data-nav="sec-news" data-i18n="nav.news">News</a></li>
+          <li><a href="#sec-education" data-nav="sec-education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#sec-experience" data-nav="sec-experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#sec-publications" data-nav="sec-publications" data-i18n="nav.publications">Publications</a></li>
+          <li><a href="#sec-oss" data-nav="sec-oss" data-i18n="nav.oss">Open Source</a></li>
+          <li><a href="#sec-honors" data-nav="sec-honors" data-i18n="nav.honors">Honors</a></li>
+        </ul>
+
+        <span class="nav-divider" aria-hidden="true"></span>
+
+        <button type="button" class="nav-util-btn" id="lang-toggle" title="Switch language">中文</button>
+        <button type="button" class="nav-util-btn nav-icon-btn" id="theme-toggle" aria-label="Change theme" title="Theme: System"></button>
+        <button type="button" class="nav-util-btn nav-icon-btn nav-menu-btn" id="menu-toggle" aria-label="Toggle menu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / About -->
+    <section class="hero" id="sec-about">
+      <div class="hero-header">
+        <h1 class="hero-title">
+          <span class="hero-name-en">Yaodong Shen</span>
+          <span class="hero-sep">·</span>
+          <span class="hero-name-zh">申耀东</span>
+        </h1>
+        <div class="social-row" id="social-row">
+          <button type="button" class="social-btn" id="hero-email-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span data-i18n="hero.emailBtn">Email</span>
+          </button>
+          <a class="social-btn" href="https://github.com/yaodong-shen" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="social-btn" href="https://openreview.net/forum?id=eAtYtntHfU" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+            <span>OpenReview</span>
+          </a>
+          <span id="email-reveal-slot"></span>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="bio-prose">
+          <div id="hero-bio"></div>
+          <p class="hero-contact-note" id="hero-contact-note"></p>
+        </div>
+
+        <aside class="avatar-column">
+          <div class="avatar-frame">
+            <img src="./assets/avatar.webp" alt="Portrait of Yaodong Shen" width="176" height="176" />
+          </div>
+          <span class="avatar-meta" id="avatar-location"></span>
+        </aside>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section" id="sec-news">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span class="section-title-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z"/></svg>
+          </span>
+          <span data-i18n="sections.news">News</span>
+        </h2>
+      </div>
+      <div class="news-scroll">
+        <ul class="news-list" id="news-list"></ul>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="sec-education">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span class="section-title-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 10-10-5-10 5 10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </span>
+          <span data-i18n="sections.education">Education</span>
+        </h2>
+        <span class="section-hint" data-i18n="hints.clickCard">Click any card to view details</span>
+      </div>
+      <div class="logo-grid logo-grid-2" id="education-grid"></div>
+      <div class="detail-panel-wrap" id="education-detail"></div>
+    </section>
+
+    <!-- Experience & Ventures -->
+    <section class="section" id="sec-experience">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span class="section-title-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          </span>
+          <span data-i18n="sections.experience">Research, Industry &amp; Ventures</span>
+        </h2>
+        <span class="section-hint" data-i18n="hints.clickCard">Click any card to view details</span>
+      </div>
+      <div class="logo-grid logo-grid-3" id="experience-grid"></div>
+      <div class="detail-panel-wrap" id="experience-detail"></div>
+    </section>
+
+    <!-- Selected Publications -->
+    <section class="section" id="sec-publications">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span class="section-title-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </span>
+          <span data-i18n="sections.publications">Selected Publications</span>
+        </h2>
+      </div>
+      <div class="pub-list" id="pub-container"></div>
+    </section>
+
+    <!-- Open-Source Contributions -->
+    <section class="section" id="sec-oss">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span class="section-title-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7M6 9v12"/></svg>
+          </span>
+          <span data-i18n="sections.oss">Open-Source Contributions</span>
+        </h2>
+      </div>
+      <div class="oss-toolbar">
+        <div class="filter-tabs" id="oss-filter-tabs"></div>
+        <div class="oss-stats" id="oss-stats"></div>
+      </div>
+      <div class="oss-grid" id="oss-grid"></div>
+    </section>
+
+    <!-- Selected Honors (Collapsed by default, progressive disclosure) -->
+    <section class="section" id="sec-honors">
+      <details class="master-disclosure" id="honors-disclosure">
+        <summary>
+          <span class="section-title" style="font-size: 19px;">
+            <span class="section-title-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </span>
+            <span data-i18n="sections.honors">Selected Honors &amp; Recognition</span>
+          </span>
+          <span class="disclosure-toggle-pill" id="honors-pill"></span>
+        </summary>
+        <div class="honors-grid" id="honors-grid"></div>
+      </details>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-card" id="lightbox-card">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Unobstructed Floating Back-to-Top -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Fixed Slim Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-copy">© 2026 Yaodong Shen · 申耀东</span>
+      <span class="footer-secondary" id="footer-updated">Hosted on GitHub Pages · Updated Dec 2026</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
