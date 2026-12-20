@@ -40,7 +40,7 @@ export const SITE_DATA = {
             Looking ahead, I hope to build an impactful open-source project of my own.
           </p>
         `,
-        contactNoteHtml: `Whether it's research collaboration, open-source work, or a casual chat, feel free to reach out anytime at <a href="mailto:yaodong.shen@seu.edu.cn" class="inline-mono-link">yaodong.shen@seu.edu.cn</a><button type="button" class="copy-inline-btn" data-copy-email-inline title="Copy email" aria-label="Copy email"></button>, or find me on <a href="https://github.com/yaodong-shen" target="_blank" rel="noopener noreferrer">GitHub</a> and <a href="https://openreview.net/forum?id=eAtYtntHfU" target="_blank" rel="noopener noreferrer">OpenReview</a>.`,
+        contactNoteHtml: `Whether it's research collaboration, open-source work, or a casual chat, feel free to reach out anytime at <a href="mailto:yaodong.shen@seu.edu.cn" class="inline-mono-link">yaodong.shen@seu.edu.cn</a><button type="button" class="copy-inline-btn" data-copy-email-inline title="Copy email" aria-label="Copy email"></button>, or find me on <a href="https://github.com/yaodong-shen" target="_blank" rel="noopener noreferrer">GitHub</a>.`,
         copy: "Copy",
         copied: "Copied to clipboard",
       },
@@ -127,7 +127,7 @@ export const SITE_DATA = {
             学业之外，我一直很关注创业和开源：在李泽湘教授的 <strong>XbotPark</strong> 组建团队拿到了首轮 50 万元投资；平时也持续给<strong>阿里系（魔搭 / AgentScope）、蚂蚁系（TorchTurbo / VSAG）以及 vLLM、Dify</strong> 等开源社区贡献代码，也期待未来能做出一个真正属于自己的、有影响力的开源项目。
           </p>
         `,
-        contactNoteHtml: `无论科研合作、开源共建还是技术交流咨询，都欢迎随时联系我：<a href="mailto:yaodong.shen@seu.edu.cn" class="inline-mono-link">yaodong.shen@seu.edu.cn</a><button type="button" class="copy-inline-btn" data-copy-email-inline title="复制邮箱" aria-label="复制邮箱"></button>，也可以在 <a href="https://github.com/yaodong-shen" target="_blank" rel="noopener noreferrer">GitHub</a> 或 <a href="https://openreview.net/forum?id=eAtYtntHfU" target="_blank" rel="noopener noreferrer">OpenReview</a> 找到我。`,
+        contactNoteHtml: `无论科研合作、开源共建还是技术交流咨询，都欢迎随时联系我：<a href="mailto:yaodong.shen@seu.edu.cn" class="inline-mono-link">yaodong.shen@seu.edu.cn</a><button type="button" class="copy-inline-btn" data-copy-email-inline title="复制邮箱" aria-label="复制邮箱"></button>，也可以在 <a href="https://github.com/yaodong-shen" target="_blank" rel="noopener noreferrer">GitHub</a> 找到我。`,
         copy: "复制",
         copied: "已复制到剪贴板",
       },
