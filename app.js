@@ -1,4 +1,4 @@
-import { SITE_DATA } from "./data.js";
+import { SITE_DATA } from "./data.js?v=2";
 
 const state = {
   lang: document.documentElement.getAttribute("lang") === "zh-CN" ? "zh-CN" : "en",
