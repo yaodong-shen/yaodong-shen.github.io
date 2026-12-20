@@ -1,4 +1,7 @@
-import { SITE_DATA } from "./data.js?v=2";
+import { SITE_DATA } from "./data.js?v=3";
+import { INLINE_ASSETS } from "./inline-assets.js?v=3";
+
+const assetSrc = (path) => INLINE_ASSETS[path] || path;
 
 const state = {
   lang: document.documentElement.getAttribute("lang") === "zh-CN" ? "zh-CN" : "en",
@@ -163,7 +166,7 @@ function renderInteractiveGrid(items, gridEl, detailEl, selectedKey) {
         <button type="button" class="logo-card ${active}" data-card-id="${item.id}" aria-expanded="${active ? "true" : "false"}">
           <div class="logo-card-top">
             <span class="org-logo-wrap ${item.logoPad ? "padded" : ""}">
-              <img src="${item.logo}" alt="${item.logoAlt || t(item.org)}" loading="lazy" />
+              <img src="${assetSrc(item.logo)}" alt="${item.logoAlt || t(item.org)}" decoding="sync" />
             </span>
             <div class="logo-card-titles">
               <div class="logo-card-org">${t(item.org)}</div>
@@ -337,7 +340,7 @@ function renderPubCard(p, pubCopy) {
   const thumbHtml = p.thumb
     ? `
       <button type="button" class="pub-thumb-btn" data-pub-id="${p.id}" aria-label="Zoom framework figure">
-        <img src="${p.thumb}" alt="${p.title}" loading="lazy" />
+        <img src="${assetSrc(p.thumb)}" alt="${p.title}" decoding="sync" />
         <span class="thumb-zoom-hint">${ZOOM_ICON}</span>
       </button>`
     : "";
@@ -421,7 +424,7 @@ function renderOSS() {
           <li class="eco-item">
             <div class="eco-item-top">
               <div class="eco-item-left">
-                <img class="comm-logo" src="${item.logo}" alt="${item.shortName}" loading="lazy" />
+                <img class="comm-logo" src="${assetSrc(item.logo)}" alt="${item.shortName}" decoding="sync" />
                 <a class="oss-repo" href="${item.repoUrl}" target="_blank" rel="noopener noreferrer" title="${item.name}">${item.shortName}</a>
               </div>
               <div class="eco-item-right">
@@ -446,7 +449,7 @@ function renderOSS() {
         <article class="eco-card">
           <div class="eco-head">
             <span class="eco-logo">
-              <img src="${eco.logo}" alt="${t(eco.title)}" loading="lazy" />
+              <img src="${assetSrc(eco.logo)}" alt="${t(eco.title)}" decoding="sync" />
             </span>
             <div class="eco-titles">
               <h3 class="eco-title">${t(eco.title)}</h3>
@@ -505,9 +508,22 @@ function renderHonors() {
    ========================================================================== */
 function openLightbox(src, caption) {
   const lb = $("#lightbox");
-  $("#lightbox-img").src = src;
-  $("#lightbox-img").alt = caption;
+  const img = $("#lightbox-img");
+  img.alt = caption;
   $("#lightbox-caption").textContent = caption;
+  const inlinePreview = INLINE_ASSETS[src];
+  if (inlinePreview) {
+    img.src = inlinePreview;
+    const hiRes = new Image();
+    hiRes.onload = () => {
+      if (lb.classList.contains("open") && img.alt === caption) {
+        img.src = src;
+      }
+    };
+    hiRes.src = src;
+  } else {
+    img.src = src;
+  }
   lb.classList.add("open");
   lb.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
