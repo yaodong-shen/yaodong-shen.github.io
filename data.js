@@ -567,12 +567,12 @@ export const SITE_DATA = {
           logo: "./assets/logos/inclusionAI.png",
           stars: 51,
           pr: "#113",
-          status: "approved",
+          status: "merged",
           prUrl: "https://github.com/inclusionAI/TorchTurbo/pull/113",
           repoUrl: "https://github.com/inclusionAI/TorchTurbo",
           desc: {
-            en: "Ling-3.0-tiny CUDA BF16 SFT support, Dockerfile & FSDP2 EP DCP resume fix (Dual LGTM).",
-            "zh-CN": "Ling-3.0-tiny CUDA 全流程 SFT 与 FSDP2 EP DCP 断点续训修复（双维护者 LGTM）。",
+            en: "Ling-3.0-tiny CUDA BF16 SFT support, Dockerfile & FSDP2 EP DCP resume fix.",
+            "zh-CN": "Ling-3.0-tiny CUDA 全流程 SFT 与 FSDP2 EP DCP 断点续训修复。",
           },
         },
         {
