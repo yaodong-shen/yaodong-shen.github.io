@@ -35,9 +35,10 @@ export const SITE_DATA = {
           <p>
             Outside academics, I'm closely involved in entrepreneurship and open source: I formed a team
             at Prof. Zexiang Li's <strong>XbotPark</strong> and secured RMB 500K in seed funding, and I
-            actively contribute to open-source communities across the <strong>Alibaba / ModelScope</strong>
-            and <strong>Ant Group</strong> ecosystems as well as <strong>vLLM</strong> and <strong>Dify</strong>.
-            Looking ahead, I hope to build an impactful open-source project of my own.
+            actively contribute to open-source communities across <strong>vLLM</strong>,
+            <strong>Alibaba / ModelScope</strong>, and <strong>Ant Group</strong> ecosystems as well
+            as <strong>Dify</strong>. Looking ahead, I hope to build an impactful open-source project
+            of my own.
           </p>
         `,
         contactNoteHtml: `Whether it's research collaboration, open-source work, or a casual chat, feel free to reach out anytime at <a href="mailto:yaodong.shen@seu.edu.cn" class="inline-mono-link">yaodong.shen@seu.edu.cn</a><button type="button" class="copy-inline-btn" data-copy-email-inline title="Copy email" aria-label="Copy email"></button>, or find me on <a href="https://github.com/yaodong-shen" target="_blank" rel="noopener noreferrer">GitHub</a>.`,
@@ -124,7 +125,7 @@ export const SITE_DATA = {
             在东大前期主要做偏标记与弱监督学习，目前有一篇 <strong>NeurIPS 2026</strong> 录用和一篇 <strong>IEEE TPAMI</strong> 在投；后面研究重心逐步转向 <strong>LLM、Agent 与 AI Infra</strong>（在小红书 OneModel 也主要参与推荐基础模型与生成式推荐），目前有工作计划投稿 <strong>ICML</strong>，也作为核心成员参与了一篇 <strong>CVPR</strong> 投稿。
           </p>
           <p>
-            学业之外，我一直很关注创业和开源：在李泽湘教授的 <strong>XbotPark</strong> 组建团队拿到了首轮 50 万元投资；平时也持续给<strong>阿里系（魔搭 / AgentScope）、蚂蚁系（TorchTurbo / VSAG）以及 vLLM、Dify</strong> 等开源社区贡献代码，也期待未来能做出一个真正属于自己的、有影响力的开源项目。
+            学业之外，我一直很关注创业和开源：在李泽湘教授的 <strong>XbotPark</strong> 组建团队拿到了首轮 50 万元投资；平时也持续给 <strong>vLLM</strong>、<strong>阿里系（魔搭 / AgentScope）</strong>、<strong>蚂蚁系（TorchTurbo / VSAG）</strong> 及 <strong>Dify</strong> 等开源社区贡献代码，也期待未来能做出一个真正属于自己的、有影响力的开源项目。
           </p>
         `,
         contactNoteHtml: `无论科研合作、开源共建还是技术交流咨询，都欢迎随时联系我：<a href="mailto:yaodong.shen@seu.edu.cn" class="inline-mono-link">yaodong.shen@seu.edu.cn</a><button type="button" class="copy-inline-btn" data-copy-email-inline title="复制邮箱" aria-label="复制邮箱"></button>，也可以在 <a href="https://github.com/yaodong-shen" target="_blank" rel="noopener noreferrer">GitHub</a> 找到我。`,
@@ -190,6 +191,15 @@ export const SITE_DATA = {
   },
 
   news: [
+    {
+      date: "2026.12",
+      kind: "internship",
+      tag: { en: "Infra", "zh-CN": "开源" },
+      text: {
+        en: '<span class="news-lead">Open Source!</span> Contributed ViT encoder CUDA Graph support for LLaVA-NeXT in <strong>vLLM V1</strong> (<a href="https://github.com/vllm-project/vllm/pull/74543" target="_blank" rel="noopener noreferrer">#74543</a>, Approved &amp; CI green), alongside merged infra PRs in <strong>TorchTurbo</strong>, <strong>AntV AVA</strong>, and <strong>ms-swift</strong>.',
+        "zh-CN": '<span class="news-lead">开源进展！</span>在 <strong>vLLM V1</strong> 中贡献 LLaVA-NeXT 视觉编码器 CUDA Graph 支持（<a href="https://github.com/vllm-project/vllm/pull/74543" target="_blank" rel="noopener noreferrer">#74543</a>，已获 Approved 且 CI 全绿），近期亦在 <strong>TorchTurbo</strong>、<strong>AntV AVA</strong> 与 <strong>ms-swift</strong> 完成核心合入。',
+      },
+    },
     {
       date: "2026.09",
       kind: "paper",
@@ -482,70 +492,70 @@ export const SITE_DATA = {
 
   ossEcosystems: [
     {
-      id: "alibaba",
-      logo: "./assets/logos/alibaba.png",
-      title: { en: "Alibaba & ModelScope", "zh-CN": "阿里系 · 魔搭与通义生态" },
-      shortTab: { en: "Alibaba", "zh-CN": "阿里系" },
+      id: "infra",
+      logo: "./assets/logos/vllm-project.png",
+      title: { en: "LLM Serving & Systems Infra", "zh-CN": "大模型推理与系统基建" },
+      shortTab: { en: "Serving & Infra", "zh-CN": "推理与基建" },
       summary: {
-        en: "LLM fine-tuning, multi-agent orchestration, and developer tooling.",
-        "zh-CN": "大模型微调、多智能体编排与研发提效工具链。",
+        en: "vLLM V1 multimodal CUDA Graph serving, tail-latency/cost auditing, reasoning eval, and ML infra.",
+        "zh-CN": "vLLM V1 多模态 CUDA Graph 推理加速、尾延迟与成本审计、推理评测及特征基建。",
       },
       previewLimit: 4,
       items: [
         {
-          name: "alibaba/open-code-review",
-          shortName: "open-code-review",
-          logo: "./assets/logos/alibaba.png",
-          stars: 59507,
-          pr: "#1448",
-          status: "merged",
-          prUrl: "https://github.com/alibaba/open-code-review/pull/1448",
-          repoUrl: "https://github.com/alibaba/open-code-review",
+          name: "vllm-project/vllm",
+          shortName: "vLLM",
+          logo: "./assets/logos/vllm-project.png",
+          stars: 99064,
+          pr: "#74543",
+          status: "approved",
+          prUrl: "https://github.com/vllm-project/vllm/pull/74543",
+          repoUrl: "https://github.com/vllm-project/vllm",
           desc: {
-            en: "Added F# language review rules and parser integration.",
-            "zh-CN": "新增 F# 语言审查规则与解析支持。",
+            en: "ViT encoder CUDA Graph capture/replay in vLLM V1 for LLaVA-NeXT multimodal serving (Approved, CI green).",
+            "zh-CN": "在 vLLM V1 中为 LLaVA-NeXT 多模态推理实现 ViT 编码器 CUDA Graph 捕获与重放（已 Approved 且 CI 全绿）。",
           },
         },
         {
-          name: "agentscope-ai/QwenPaw",
-          shortName: "QwenPaw",
-          logo: "./assets/logos/agentscope-ai.png",
-          stars: 38419,
-          pr: "#6502",
+          name: "antvis/AVA",
+          shortName: "AntV AVA",
+          logo: "./assets/logos/antvis.png",
+          stars: 1752,
+          pr: "#1175",
           status: "merged",
-          prUrl: "https://github.com/agentscope-ai/QwenPaw/pull/6502",
-          repoUrl: "https://github.com/agentscope-ai/QwenPaw",
+          prUrl: "https://github.com/antvis/AVA/pull/1175",
+          repoUrl: "https://github.com/antvis/AVA",
           desc: {
-            en: "Fixed developer setup instructions to include test extra dependencies.",
-            "zh-CN": "补齐开发环境测试依赖配置指引。",
+            en: "Contributed LLM serving tail-latency (TTFT/TPOT/P99) and multi-metric cost audit case pack.",
+            "zh-CN": "贡献《LLM 推理服务尾延迟（TTFT/TPOT/P99）与多维成本审计》案例包。",
           },
         },
         {
-          name: "agentscope-ai/agentscope",
-          shortName: "AgentScope",
-          logo: "./assets/logos/agentscope-ai.png",
-          stars: 37621,
-          pr: "#2544",
+          name: "EleutherAI/lm-evaluation-harness",
+          shortName: "LM Eval Harness",
+          logo: "./assets/logos/EleutherAI.png",
+          stars: 14684,
+          pr: "#3959",
           status: "merged",
-          prUrl: "https://github.com/agentscope-ai/agentscope/pull/2544",
-          repoUrl: "https://github.com/agentscope-ai/agentscope",
+          prUrl: "https://github.com/EleutherAI/lm-evaluation-harness/pull/3959",
+          repoUrl: "https://github.com/EleutherAI/lm-evaluation-harness",
           desc: {
-            en: "Fixed multi-agent pipeline to honor verifier context reset across turns.",
-            "zh-CN": "修复多智能体流水线验证器上下文重置不生效的问题。",
+            en: "Added think_end_token support for reasoning-model chat completions evaluation.",
+            "zh-CN": "为推理模型评测补齐 chat completions 的 think_end_token 支持。",
           },
         },
         {
-          name: "modelscope/ms-swift",
-          shortName: "ms-swift",
-          logo: "./assets/logos/modelscope.png",
-          stars: 16327,
-          pr: "#9832",
+          name: "feast-dev/feast",
+          shortName: "Feast",
+          logo: "./assets/logos/feast-dev.png",
+          stars: 7399,
+          pr: "#6697",
           status: "merged",
-          prUrl: "https://github.com/modelscope/ms-swift/pull/9832",
-          repoUrl: "https://github.com/modelscope/ms-swift",
+          prUrl: "https://github.com/feast-dev/feast/pull/6697",
+          repoUrl: "https://github.com/feast-dev/feast",
           desc: {
-            en: "Preserved explicit PEFT LoRA dtype during model initialization.",
-            "zh-CN": "修复微调初始化时显式 PEFT LoRA dtype 被覆盖的问题。",
+            en: "Added remote registry client packaging extra for lightweight deployments.",
+            "zh-CN": "补齐轻量级远程 registry 客户端可选依赖项。",
           },
         },
       ],
@@ -556,8 +566,8 @@ export const SITE_DATA = {
       title: { en: "Ant Group & inclusionAI", "zh-CN": "蚂蚁系 · inclusionAI / AntV" },
       shortTab: { en: "Ant Group", "zh-CN": "蚂蚁系" },
       summary: {
-        en: "Distributed LLM training infra, C++/CUDA vector search kernels, and data visualization.",
-        "zh-CN": "大模型分布式训练基建、C++/CUDA 向量检索内核与数据可视化。",
+        en: "Distributed LLM training infra, C++/CUDA vector search kernels, and serving visualization.",
+        "zh-CN": "大模型分布式训练基建、C++/CUDA 向量检索内核与推理可视化。",
       },
       previewLimit: 4,
       items: [
@@ -620,56 +630,70 @@ export const SITE_DATA = {
       ],
     },
     {
-      id: "infra",
-      logo: "./assets/logos/vllm-project.png",
-      title: { en: "LLM Inference & ML Infra", "zh-CN": "大模型推理与评测基建" },
-      shortTab: { en: "Inference & Infra", "zh-CN": "推理与基建" },
+      id: "alibaba",
+      logo: "./assets/logos/alibaba.png",
+      title: { en: "Alibaba & ModelScope", "zh-CN": "阿里系 · 魔搭与通义生态" },
+      shortTab: { en: "Alibaba", "zh-CN": "阿里系" },
       summary: {
-        en: "Multimodal serving acceleration, reasoning-model evaluation, and ML feature infra.",
-        "zh-CN": "多模态推理加速、推理模型评测基准与特征工程基建。",
+        en: "LLM fine-tuning, multi-agent orchestration, and developer tooling.",
+        "zh-CN": "大模型微调、多智能体编排与研发提效工具链。",
       },
       previewLimit: 4,
       items: [
         {
-          name: "vllm-project/vllm",
-          shortName: "vLLM",
-          logo: "./assets/logos/vllm-project.png",
-          stars: 99064,
-          pr: "#74543",
-          status: "open",
-          prUrl: "https://github.com/vllm-project/vllm/pull/74543",
-          repoUrl: "https://github.com/vllm-project/vllm",
+          name: "modelscope/ms-swift",
+          shortName: "ms-swift",
+          logo: "./assets/logos/modelscope.png",
+          stars: 16327,
+          pr: "#9832",
+          status: "merged",
+          prUrl: "https://github.com/modelscope/ms-swift/pull/9832",
+          repoUrl: "https://github.com/modelscope/ms-swift",
           desc: {
-            en: "ViT encoder CUDA Graph capture/replay support for LLaVA-NeXT multimodal inference.",
-            "zh-CN": "为 LLaVA-NeXT 多模态推理实现 ViT 编码器 CUDA Graph 捕获与重放。",
+            en: "Preserved explicit PEFT LoRA dtype during model initialization.",
+            "zh-CN": "修复微调初始化时显式 PEFT LoRA dtype 被覆盖的问题。",
           },
         },
         {
-          name: "EleutherAI/lm-evaluation-harness",
-          shortName: "LM Eval Harness",
-          logo: "./assets/logos/EleutherAI.png",
-          stars: 14684,
-          pr: "#3959",
+          name: "agentscope-ai/agentscope",
+          shortName: "AgentScope",
+          logo: "./assets/logos/agentscope-ai.png",
+          stars: 37621,
+          pr: "#2544",
           status: "merged",
-          prUrl: "https://github.com/EleutherAI/lm-evaluation-harness/pull/3959",
-          repoUrl: "https://github.com/EleutherAI/lm-evaluation-harness",
+          prUrl: "https://github.com/agentscope-ai/agentscope/pull/2544",
+          repoUrl: "https://github.com/agentscope-ai/agentscope",
           desc: {
-            en: "Added think_end_token support for reasoning-model chat completions evaluation.",
-            "zh-CN": "为推理模型评测补齐 chat completions 的 think_end_token 支持。",
+            en: "Fixed multi-agent pipeline to honor verifier context reset across turns.",
+            "zh-CN": "修复多智能体流水线验证器上下文重置不生效的问题。",
           },
         },
         {
-          name: "feast-dev/feast",
-          shortName: "Feast",
-          logo: "./assets/logos/feast-dev.png",
-          stars: 7399,
-          pr: "#6697",
+          name: "agentscope-ai/QwenPaw",
+          shortName: "QwenPaw",
+          logo: "./assets/logos/agentscope-ai.png",
+          stars: 38419,
+          pr: "#6502",
           status: "merged",
-          prUrl: "https://github.com/feast-dev/feast/pull/6697",
-          repoUrl: "https://github.com/feast-dev/feast",
+          prUrl: "https://github.com/agentscope-ai/QwenPaw/pull/6502",
+          repoUrl: "https://github.com/agentscope-ai/QwenPaw",
           desc: {
-            en: "Added remote registry client packaging extra for lightweight deployments.",
-            "zh-CN": "补齐轻量级远程 registry 客户端可选依赖项。",
+            en: "Fixed developer setup instructions to include test extra dependencies.",
+            "zh-CN": "补齐开发环境测试依赖配置指引。",
+          },
+        },
+        {
+          name: "alibaba/open-code-review",
+          shortName: "open-code-review",
+          logo: "./assets/logos/alibaba.png",
+          stars: 59507,
+          pr: "#1448",
+          status: "merged",
+          prUrl: "https://github.com/alibaba/open-code-review/pull/1448",
+          repoUrl: "https://github.com/alibaba/open-code-review",
+          desc: {
+            en: "Added F# language review rules and parser integration.",
+            "zh-CN": "新增 F# 语言审查规则与解析支持。",
           },
         },
       ],

@@ -1,4 +1,4 @@
-import { SITE_DATA } from "./data.js?v=4";
+import { SITE_DATA } from "./data.js?v=5";
 import { INLINE_ASSETS } from "./inline-assets.js?v=3";
 
 const assetSrc = (path) => INLINE_ASSETS[path] || path;
