@@ -196,8 +196,8 @@ export const SITE_DATA = {
       kind: "internship",
       tag: { en: "Infra", "zh-CN": "开源" },
       text: {
-        en: '<span class="news-lead">Open Source!</span> Contributed ViT encoder CUDA Graph support for LLaVA-NeXT in <strong>vLLM V1</strong> (<a href="https://github.com/vllm-project/vllm/pull/74543" target="_blank" rel="noopener noreferrer">#74543</a>, Approved &amp; CI green), alongside merged infra PRs in <strong>TorchTurbo</strong>, <strong>AntV AVA</strong>, and <strong>ms-swift</strong>.',
-        "zh-CN": '<span class="news-lead">开源进展！</span>在 <strong>vLLM V1</strong> 中贡献 LLaVA-NeXT 视觉编码器 CUDA Graph 支持（<a href="https://github.com/vllm-project/vllm/pull/74543" target="_blank" rel="noopener noreferrer">#74543</a>，已获 Approved 且 CI 全绿），近期亦在 <strong>TorchTurbo</strong>、<strong>AntV AVA</strong> 与 <strong>ms-swift</strong> 完成核心合入。',
+        en: '<span class="news-lead">Open Source!</span> Merged ViT encoder CUDA Graph support for LLaVA-NeXT in <strong>vLLM V1</strong> (<a href="https://github.com/vllm-project/vllm/pull/74543" target="_blank" rel="noopener noreferrer">#74543</a>, up to 41% lower encoder mean latency &amp; 43% lower P99 on H100), alongside merged infra PRs in <strong>TorchTurbo</strong>, <strong>AntV AVA</strong>, and <strong>ms-swift</strong>.',
+        "zh-CN": '<span class="news-lead">开源合入！</span>在 <strong>vLLM V1</strong> 中贡献的 LLaVA-NeXT 视觉编码器 CUDA Graph 支持正式合入（<a href="https://github.com/vllm-project/vllm/pull/74543" target="_blank" rel="noopener noreferrer">#74543</a>，H100 单图编码均值延迟最高降 41%、P99 降 43%），近期亦在 <strong>TorchTurbo</strong>、<strong>AntV AVA</strong> 与 <strong>ms-swift</strong> 完成核心合入。',
       },
     },
     {
@@ -508,12 +508,12 @@ export const SITE_DATA = {
           logo: "./assets/logos/vllm-project.png",
           stars: 99064,
           pr: "#74543",
-          status: "approved",
+          status: "merged",
           prUrl: "https://github.com/vllm-project/vllm/pull/74543",
           repoUrl: "https://github.com/vllm-project/vllm",
           desc: {
-            en: "ViT encoder CUDA Graph capture/replay in vLLM V1 for LLaVA-NeXT multimodal serving (Approved, CI green).",
-            "zh-CN": "在 vLLM V1 中为 LLaVA-NeXT 多模态推理实现 ViT 编码器 CUDA Graph 捕获与重放（已 Approved 且 CI 全绿）。",
+            en: "ViT encoder CUDA Graph capture/replay in vLLM V1 for LLaVA-NeXT multimodal serving (12–41% lower mean / 35–43% lower P99 latency on H100).",
+            "zh-CN": "在 vLLM V1 中为 LLaVA-NeXT 多模态推理实现 ViT 编码器 CUDA Graph 捕获与重放（H100 均值延迟降 12–41%，P99 降 35–43%）。",
           },
         },
         {
