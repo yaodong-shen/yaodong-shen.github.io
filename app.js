@@ -1,5 +1,5 @@
-import { SITE_DATA } from "./data.js?v=5";
-import { INLINE_ASSETS } from "./inline-assets.js?v=3";
+import { SITE_DATA } from "./data.js?v=6";
+import { INLINE_ASSETS } from "./inline-assets.js?v=4";
 
 const assetSrc = (path) => INLINE_ASSETS[path] || path;
 
@@ -392,9 +392,16 @@ function renderOSS() {
       });
     });
 
-  const mergedCount = allItems.filter((x) => x.status === "merged").length;
+  const mergedCount = allItems.reduce(
+    (acc, x) => acc + (x.mergedCount ?? (x.status === "merged" ? 1 : 0)),
+    0
+  );
+  const activeCount = allItems.reduce(
+    (acc, x) => acc + (x.activeCount ?? (x.status !== "merged" ? 1 : 0)),
+    0
+  );
   const totalStars = allItems.reduce((acc, x) => acc + x.stars, 0);
-  $("#oss-stats").innerHTML = ossCopy.statsHtml(mergedCount, formatStars(totalStars));
+  $("#oss-stats").innerHTML = ossCopy.statsHtml(mergedCount, activeCount, formatStars(totalStars));
 
   const visibleEcos =
     state.ossEcosystem === "all"
@@ -445,14 +452,21 @@ function renderOSS() {
             )}</button>`
           : "";
 
+      const focusBadgeHtml = eco.featured
+        ? `<span class="eco-focus-badge">${ossCopy.featuredBadge}</span>`
+        : "";
+
       return `
-        <article class="eco-card">
+        <article class="eco-card ${eco.featured ? "eco-featured" : "eco-secondary"}">
           <div class="eco-head">
             <span class="eco-logo">
               <img src="${assetSrc(eco.logo)}" alt="${t(eco.title)}" decoding="sync" />
             </span>
             <div class="eco-titles">
-              <h3 class="eco-title">${t(eco.title)}</h3>
+              <div class="eco-title-row">
+                <h3 class="eco-title">${t(eco.title)}</h3>
+                ${focusBadgeHtml}
+              </div>
               <div class="eco-meta">
                 <span>${eco.items.length} projects</span>
                 <span>·</span>

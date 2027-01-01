@@ -1285,6 +1285,35 @@ html[data-theme="dark"] .filter-tab.active {
   box-shadow: var(--shadow-xs);
 }
 
+.eco-card.eco-featured {
+  border-top: 2px solid var(--primary);
+}
+
+.eco-card.eco-secondary {
+  background: var(--surface-muted, var(--surface));
+}
+
+.eco-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.eco-focus-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1.5px 7px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  background: var(--primary-soft);
+  color: var(--primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .eco-head {
   display: flex;
   align-items: center;
